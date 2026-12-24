@@ -52,9 +52,9 @@
     "node": ">=20.19.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
-    "@openai/codex-sdk": "0.154.0",
-    "acorn": "8.18.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@openai/codex-sdk": "0.179.0",
+    "acorn": "8.19.2",
     "ajv": "8.20.0",
     "zod": "4.6.7"
   },
@@ -63,9 +63,9 @@
     "fast-uri": "3.1.9"
   },
   "devDependencies": {
-    "@types/node": "^22.20.2",
-    "@vitest/coverage-v8": "^4.1.11",
-    "typescript": "^7.0.2",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^4.1.12",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.10"
   },
   "license": "MIT"
